@@ -12,6 +12,7 @@
     </head>
     <body class="font-[inter,sans-serif]">
         <div class="grid">
+            <!-- header -->
             <div class="flex bg-[#285430] items-center justify-between h-14 px-4 md:px-16 rounded-t-2xl">
                 <!-- mobile layout -->
                 <p class="md:hidden"><svg width="20" height="20" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
@@ -32,7 +33,7 @@
                     <p><svg width="20" height="20" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10 1H6V6L1 6V10H6V15H10V10H15V6L10 6V1Z" fill="#C9DACA"></path>
                     </svg></p>
-                    <a href="" class="text-[#285430] bg-[#FFFFFF] px-6 py-4 -mb-4 rounded-t-xl">Users</a>
+                    <a href="" class="text-[#285430] bg-[#FFFFFF] px-6 py-4 -mb-4 rounded-t-xl">Doctors</a>
                     <a href="">Patients</a>
                     <a href="">hospitals</a>
                     <a href="">Notice</a>
@@ -101,8 +102,9 @@
                 </div>
             </div>
             <!-- end mobileMenu -->
+            <!-- navbar -->
             <div class="md:flex items-center bg-[#FFFFFF] px-4 md:px-16 text-[#C9C9C9] space-x-4 md:space-x-6 h-18 font-semibold text-[12px] hidden">
-                <p><button class="bg-[#F4FFF3] text-[#608E4F] px-4 md:px-6 py-2.5 rounded-lg">Docter</button></p>
+                <p><button class="bg-[#F4FFF3] text-[#608E4F] px-4 md:px-6 py-2.5 rounded-lg">Docters</button></p>
                 <p>Adminstration</p>
                 <p>Accounts</p>
                 <p><svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -110,6 +112,7 @@
                     <rect x="13" y="9.5" width="5" height="5" rx="1.8" fill="#E5E5E5" />
                 </svg></p>
             </div>
+            <!-- hero section -->
             <div class="bg-[#FAFAFA] px-4 md:px-16 pt-8 pb-8">
                 <div class="bg-[#FFFFFF] px-2 md:px-6 pt-4 rounded-xl">
                     <div class="flex justify-between md:pb-9 font-semibold">
@@ -118,13 +121,12 @@
                             <p class="text-xs text-[#B8B8C5] font-normal">345 available doctors</p>
                         </div>
                         <div>
-                            <a href="index_02.html"><button class="flex items-center bg-[#5F8D4E] px-2 py-1 rounded-lg text-[#FFFFFF] text-[12px] font-medium">
-                                <svg class="pr-1" width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M10.5 13C7.18 13 4.5 15.68 4.5 19H16.5C16.5 15.68 13.82 13 10.5 13Z" fill="white" />
-                                    <circle cx="10.5" cy="8.5" r="3.5" fill="white" fill-opacity="0.5" />
-                                    <path d="M17.5 7.5H21.5M19.5 5.5V9.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.6" />
-                                </svg>Add new doctor</button>
-                            </a>
+                            <button class="flex items-center bg-[#5F8D4E] px-2 py-1 rounded-lg text-[#FFFFFF] text-[12px] font-medium">
+                            <svg class="pr-1" width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10.5 13C7.18 13 4.5 15.68 4.5 19H16.5C16.5 15.68 13.82 13 10.5 13Z" fill="white" />
+                                <circle cx="10.5" cy="8.5" r="3.5" fill="white" fill-opacity="0.5" />
+                                <path d="M17.5 7.5H21.5M19.5 5.5V9.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.6" />
+                            </svg><a href="/index-form.html">Add new doctor</a></button>
                         </div>
                     </div>
                     <!-- Toggle Buttons for mobile -->
